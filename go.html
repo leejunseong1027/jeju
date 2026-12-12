@@ -18,7 +18,7 @@ p{max-width:360px;margin:12px auto}small{color:#5b6b73}
 <p><small>앱이 안 열리면 초록 버튼을 한 번 눌러 주세요. 다 보고 나면 이 창은 닫아도 돼요.</small></p>
 <script>
 (function(){
-var h=decodeURIComponent((location.hash||"").slice(1));      // e.g. route/car?dlat=..&dname=..  or  search?query=..
+var h=(location.hash||"").slice(1);  // route/car?dlat=..&dname=.. or search?query=.. (names stay percent-encoded)
 if(!/^(route\/car|search)\?/.test(h)){document.getElementById("t").textContent="주소가 올바르지 않아요";return}
 var APP=encodeURIComponent("https://leejunseong1027.github.io/jeju/");
 var q=h+"&appname="+APP;
