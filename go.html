@@ -35,6 +35,10 @@ if(/^k\/(route|search)\?/.test(h)){            // Kakao Map
   name=nameOf(/[?&](?:dname|query)=([^&]*)/);
   var WEBN=web="https://map.naver.com/p/search/"+encodeURIComponent(name);
   url=android?"intent://"+q+"#Intent;scheme=nmap;action=android.intent.action.VIEW;category=android.intent.category.BROWSABLE;package=com.nhn.android.nmap;S.browser_fallback_url="+encodeURIComponent(WEBN)+";end":"nmap://"+q;
+}else if(/^tel\/[0-9-]{8,14}$/.test(h)){      // phone call
+  var num=h.slice(4);document.title="전화 걸기";
+  T.textContent=num;A.href="tel:"+num.replace(/-/g,"");A.className="nv";A.textContent="전화 걸기";
+  W.style.display="none";location.href=A.href;return;
 }else{T.textContent="주소가 올바르지 않아요";return}
 if(name)T.textContent=name;
 A.href=url;W.href=web;
