@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>우리 가족 제주 겨울여행</title>
+<meta property="og:title" content="우리 가족 제주 겨울여행">
+<meta property="og:description" content="1월 5일~7일 · 일정, 맛집, 길 안내">
+<meta property="og:image" content="https://leejunseong1027.github.io/jeju/og.jpg">
+<meta property="og:type" content="website">
+<style>
+body{margin:0;font:18px/1.6 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:#e4f5fc;color:#17252d;padding:32px 20px;text-align:center}
+a{display:block;max-width:360px;margin:20px auto 0;padding:16px;border-radius:14px;background:#ff7a00;color:#fff;font-weight:700;text-decoration:none}
+p{max-width:360px;margin:12px auto}
+small{color:#5b6b73}
+</style>
+</head>
+<body>
+<h1 style="font-size:24px">우리 가족 제주 겨울여행</h1>
+<p id="m">여행 페이지를 여는 중이에요…</p>
+<a id="go" href="https://claude.ai/artifact/6idtKdcekEi1iezRMCiUws">여행 페이지 열기</a>
+<p><small>카톡에서는 크롬(안드로이드)이나 사파리(아이폰)로 자동으로 넘어가요. 넘어간 뒤 이 창은 닫으셔도 돼요.</small></p>
+<script>
+(function(){
+var U="https://claude.ai/artifact/6idtKdcekEi1iezRMCiUws";
+var ua=navigator.userAgent||"";
+var kakao=/KAKAOTALK/i.test(ua), android=/Android/i.test(ua);
+var ext="kakaotalk://web/openExternal?url="+encodeURIComponent(U);
+var go=document.getElementById("go");
+if(kakao){
+  var t=android?"intent://claude.ai/artifact/6idtKdcekEi1iezRMCiUws#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(U)+";end":ext;
+  go.href=t;
+  go.textContent=android?"크롬으로 열기":"사파리로 열기";
+  document.getElementById("m").textContent=android?"크롬으로 여는 중이에요…":"사파리로 여는 중이에요…";
+  location.href=t;
+}else{
+  location.replace(U);
+}
+})();
+</script>
+</body>
+</html>
