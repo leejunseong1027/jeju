@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>제주 여행 한눈에</title>
+<meta property="og:title" content="우리 가족 제주 여행 한눈에">
+<meta property="og:description" content="1월 5일~7일 · 지역별 볼 곳, 맛집, 카페, 비 올 때 갈 곳">
+<meta property="og:image" content="https://leejunseong1027.github.io/jeju/og.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap">
+<style>
+:root{color-scheme:light;--ink:#14212b;--mut:#46555f;--sea:#bfe6f5;--d1:#00649c;--d2:#c24a00;--d3:#b5123a;--d4:#5a3d9e;--d5:#6e4420;--d6:#2f5d73;--hd:"Do Hyeon","Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:#dfe5e8;scroll-padding-top:70px;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{max-width:430px;min-height:100vh;margin:0 auto;background:#fff;color:var(--ink);font:500 19px/1.45 "Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3,h4,h5{font-family:var(--hd);font-weight:400;line-height:1.12;margin:0}
+p{margin:0}
+a{color:inherit}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.in{padding-inline:18px}
+header{background:var(--sea);padding-top:24px}
+h1{font-size:clamp(34px,10.5vw,44px)}
+header p{margin-top:6px;font-size:20px}
+#map{display:block;width:100%;height:auto;margin-top:4px}
+#map text{font-family:var(--hd);font-size:48px}
+#map .h{paint-order:stroke;stroke:#fff;stroke-width:12px;stroke-linejoin:round;fill:var(--ink)}
+#map .rn{font-size:32px}
+#map.rt .pl{opacity:.25}
+.rq{font-size:22px;font-weight:700;margin-top:4px}
+.rbt{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.rbt button{min-height:66px;border-radius:12px;border:3px solid var(--ink);background:#fff;color:var(--ink);font-family:inherit;font-weight:700;font-size:21px;line-height:1.15;cursor:pointer}
+.rbt button small{display:block;font-size:16px;font-weight:500}
+.rbt button[aria-pressed=true]{background:var(--ink);color:#fff}
+#rout{padding-bottom:22px}
+.rsum{margin-top:12px;font-weight:700}
+.day{background:#fff;border-radius:12px;padding:12px 14px;margin-top:10px}
+.day h5{font-size:26px;margin-bottom:6px}
+.off,.note{color:#a32a00;font-weight:700}
+.off{margin-top:6px}
+.note{font-size:20px}
+.chips a{display:inline-block;margin:8px 6px 0 0;padding:6px 10px;border-radius:8px;background:var(--c);color:#fff;text-decoration:none;font-size:17px;font-weight:700}
+nav{position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 2px 0 #d5dde2;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:8px 8px}
+nav a{display:grid;place-items:center;min-height:50px;border-radius:10px;border:3px solid var(--c);color:var(--c);font-weight:700;font-size:16px;letter-spacing:-.8px;line-height:1.1;text-align:center;text-decoration:none}
+nav a[aria-current=true]{background:var(--c);color:#fff}
+.dh{background:var(--c);color:#fff;padding-block:20px}
+h3{font-size:38px}
+.dh p{margin-top:4px}
+section>.in{padding-bottom:28px}
+h4{color:var(--c);font-size:28px;padding:24px 0 6px}
+ul{list-style:none;margin:0;padding:0}
+li{padding-block:16px;border-bottom:2px solid #dde4e8}
+li:last-child{border:0}
+li b{display:block;font:400 27px/1.15 var(--hd)}
+li p{margin-top:3px}
+.tg{margin-top:2px}
+.cr,.rv{display:inline-block;margin:4px 6px 0 0;padding:3px 10px;border-radius:6px;font-size:18px;font-weight:700;border:2px solid}
+.cr.hot{background:#ffe1d6;color:#9a2600;border-color:#d9481a}
+.cr.calm{background:#ddf1e4;color:#0a5c2e;border-color:#2e8b57}
+.rv{color:var(--mut);border-color:var(--mut);font-size:17px}
+.rv.ok{background:#0a7a3d;border-color:#0a7a3d;color:#fff}
+.bt{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:8px;margin-top:12px}
+.bt a{display:grid;place-items:center;min-height:56px;padding:4px 2px;border-radius:12px;font-weight:700;font-size:18px;line-height:1.15;text-decoration:none;text-align:center}
+.nvb{background:#03c75a;color:#fff}
+.go{background:#fee500;color:#191600}
+.tel{border:3px solid var(--ink)}
+.tel small{display:block;font-size:16px;font-weight:500;white-space:nowrap}
+.cap{font-size:18px;color:var(--mut)}
+.wl{display:grid;place-items:center;min-height:54px;margin-top:12px;border-radius:12px;background:var(--c);color:#fff;font-weight:700;text-decoration:none}
+.bk{margin-top:14px;border:3px solid var(--c);border-radius:14px;padding:12px 14px 2px}
+.bk>b{display:block;font:400 28px/1.15 var(--hd)}
+.bk>p{font-weight:700;color:#a32a00}
+.bk li b{font-size:24px}
+.rk{font-size:19px;white-space:nowrap}
+.lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:12px;font:400 24px/1.2 var(--hd)}
+.more{background:var(--sea);padding-block:30px}
+.more h2{font-size:34px;margin-bottom:8px}
+.more a.r{display:grid;align-items:center;min-height:62px;border-bottom:2px solid #14212b33;font-weight:700;font-size:21px}
+details{margin-top:22px;font-size:18px}
+summary{cursor:pointer;min-height:44px}
+details p{margin:0 0 8px}
+#top{position:fixed;right:max(14px,calc(50vw - 201px));bottom:18px;z-index:9;display:grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--ink);color:#fff;font-weight:700;font-size:16px;line-height:1.1;text-align:center;text-decoration:none;box-shadow:0 3px 10px #0005;opacity:0;pointer-events:none;transition:opacity .2s}
+#top.on{opacity:1;pointer-events:auto}
+#top span{font-size:24px;display:block}
+#top:focus-visible{outline-color:#fee500}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#top{transition:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="in"><h1>우리 가족 제주 여행</h1><p>1월 5일(화) ~ 7일(목) · 2박 3일 · 9명</p>
+ <svg id="map" viewBox="20 30 960 545" role="img" aria-label="제주 지도. 북쪽에 제주시, 동쪽 끝에 성산, 남쪽에 서귀포, 서남쪽에 산방산과 모슬포가 있습니다. 숙소는 제주시 서쪽입니다."></svg>
+ <div id="rbox"><p class="rq">공항에서 어느 쪽으로 돌까요?</p><div class="rbt"><button type="button" data-r="L" aria-pressed="false">← 왼쪽으로<small>서쪽 먼저</small></button><button type="button" data-r="R" aria-pressed="false">오른쪽으로 →<small>동쪽 먼저</small></button></div><div id="rout" aria-live="polite"></div></div></div>
+</header>
+<nav id="nav" aria-label="지역 고르기"></nav>
+<a id="top" href="#" aria-label="맨 위로 가기"><div><span>↑</span>위로</div></a>
+<main id="main"></main>
+<div class="more"><div class="in"><h2>더 궁금할 때</h2><p>예전에 만든 자세한 페이지예요. 거기 나온 시간은 참고만 하세요.</p><div id="more"></div>
+<details><summary>미리 예약할 곳</summary><p>9명이라 가는 날이 정해지면 먼저 전화하세요.</p><p>부두식당(대방어): 064-794-1223</p><p>늘봄흑돼지: 064-744-9001</p><p>항구식당: 064-794-2254</p><p>마노르블랑: 귤 따기를 하는지 먼저 확인</p></details></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const GO="https://leejunseong1027.github.io/jeju/go.html#",OLD="https://claude.ai/artifact/6idtKdcekEi1iezRMCiUws#";
+const L=[
+{id:"east",c:"--d1",k:"동쪽",far:"숙소에서 차로 1시간 20분쯤",q:"성산읍 날씨",see:[
+ {n:"성산일출봉",x:"꼭대기까지 왕복 50분. 중간까지만 가도 돼요.",p:["성산일출봉",33.45889,126.94082]},
+ {n:"비자림",x:"평평한 숲길 한 바퀴 1시간쯤. 어른 3,000원, 오후 5시까지 들어가요.",p:"제주 비자림"},
+ {n:"광치기해변",x:"성산일출봉이 정면으로 보이는 바닷가",p:"제주 광치기해변"},
+ {n:"아쿠아플라넷",x:"큰 실내 수족관. 비 오는 날 좋아요.",p:"아쿠아플라넷 제주"},
+ {n:"빛의 벙커",x:"실내 그림 전시. 비 오는 날 좋아요.",p:"빛의 벙커"}],eat:[
+ {n:"부뚜막식당",x:"갈치조림. 시키면 통갈치구이도 같이 나와요.",rv:"예약 가능",p:"성산 부뚜막식당",tel:"064-782-8941"},
+ {n:"오조해녀의집",cr:"calm",x:"전복죽. 성산일출봉에서 차로 10분",p:["오조해녀의집",33.4687,126.92232],tel:"064-784-7789"},
+ {n:"한라전복 성산본점",x:"전복돌솥밥. 오전 10시~오후 3시만 열어요.",w:"수요일은 쉬는 날",rv:"예약 가능",p:"한라전복 성산본점",tel:"064-782-5190"}]},
+{id:"southwest",c:"--d2",k:"서남쪽",far:"숙소에서 차로 35~40분",q:"안덕면 날씨",see:[
+ {n:"산방산 탄산온천",x:"따뜻한 온천. 세면도구를 챙기세요.",p:["산방산탄산온천",33.24894,126.29875]},
+ {n:"카멜리아힐",x:"동백꽃 정원. 1월이 동백꽃 철이에요. 길이 평평해요.",p:["카멜리아힐",33.28963,126.36989]},
+ {n:"귤 따기 · 마노르블랑",x:"귤을 직접 따요.",p:["마노르블랑",33.25424,126.29465]},
+ {n:"사계해변",x:"산방산이 보이는 바닷가",p:"제주 사계해변"},
+ {n:"송악산 둘레길",x:"오르막이 거의 없는 바닷가 나무길. 산방산과 형제섬이 보여요.",w:"꼭대기 쪽은 막혀 있어요",p:"송악산 둘레길"},
+ {n:"오설록 티뮤지엄",x:"녹차밭과 실내 찻집. 비 오는 날 좋아요.",p:"오설록 티뮤지엄"}],eat:[
+ {n:"부두식당 · 대방어 꼭!",x:"1964년부터 한 모슬포항 대방어횟집. 1월이 대방어 제철이에요. 오전 10시~밤 10시, 쉬는 날 없음",w:"9명 자리와 대방어 값을 미리 전화로 물어봐요.",rv:"예약 가능",p:"모슬포 부두식당",tel:"064-794-1223"},
+ {n:"춘미향",x:"갈치조림. 산방산 근처",p:"사계 춘미향",tel:"0507-1320-5562"},
+ {n:"항구식당",x:"모슬포항 생선회와 제철 방어. 오후 3시~4시는 쉬는 시간",rv:"예약 가능",p:"모슬포 항구식당",tel:"064-794-2254"},
+ {n:"만선식당",cr:"hot",x:"고등어회. 겨울 고등어는 기름져서 맛있어요. 항구식당 근처 하모항",w:"화요일(5일)은 쉬는 날",rv:"예약 가능",p:"모슬포 만선식당",tel:"064-794-6300"}]},
+{id:"seogwipo",c:"--d3",k:"서귀포",far:"숙소에서 차로 55분쯤",q:"남원읍 날씨",see:[
+ {n:"붉은오름자연휴양림",x:"키 큰 나무 숲의 평평한 1km 길. 1명에 1,000원",w:"눈이 오면 길이 얼 수 있어요",p:"붉은오름자연휴양림"}],eat:[
+ {n:"가시식당",x:"두루치기와 몸국. 표선 가시리 마을, 붉은오름에서 가까워요.",w:"오후 3시~5시는 쉬는 시간",rv:"예약 가능",p:"표선 가시식당",tel:"064-787-1035"},
+ {n:"나목도식당",x:"두루치기와 순대국수. 가시식당 근처",w:"6일 수요일은 쉬는 날",rv:"예약 가능",p:"표선 나목도식당",tel:"064-787-1202"},
+ {n:"천짓골식당",cr:"hot",x:"돔베고기(삶은 흑돼지를 눈앞에서 썰어줘요). 서귀포 시내, 저녁에만 열어요.",w:"일요일은 쉬는 날",rv:"예약 안 받아요",p:"서귀포 천짓골식당",tel:"064-763-0399"}]},
+{id:"jejusi",c:"--d4",k:"제주시",far:"공항 근처 · 숙소에서 차로 25분쯤",q:"제주시 날씨",see:[
+ {n:"동문시장 · 선물 사기",x:"시장은 여기 한 곳만. 공항에서 차로 10분이라 도착한 날이나 떠나는 날 30~40분만 들러요. 오메기떡·귤·한라봉. 무거운 건 택배로 보내요.",p:["동문시장",33.51224,126.52759]},
+ {n:"이호테우해변",x:"말 모양 등대가 있는 바닷가",p:["이호테우해수욕장",33.49623,126.45546]}],eat:[
+ {n:"늘봄흑돼지",cr:"calm",x:"흑돼지. 식당이 커서 9명이 들어가는 방이 있어요.",rv:"예약 가능",p:["늘봄흑돼지",33.47949,126.47284],tel:"064-744-9001"},
+ {n:"숙성도 노형본관",cr:"hot",x:"숙성 흑돼지. 노형, 늘봄흑돼지와 같은 동네예요.",w:"줄이 아주 길어요. 테이블링 앱으로 미리 줄 서고 가요.",rv:"앱으로 줄서기",p:"숙성도 노형본관",tel:"0507-1335-5211"},
+ {n:"우진해장국",cr:"hot",x:"고사리육개장. 아침 6시에 열어요. 문 열 때 가면 덜 기다려요.",rv:"예약 안 받아요",p:"제주 우진해장국",tel:"064-757-3393"},
+ {n:"애월오누이",x:"성게미역국과 고사리 두루치기. 아침 7시에 열어요. 숙소에서 차로 20분쯤",p:"애월오누이",tel:"064-748-0233"}]}
+];
+const CF={
+east:[
+ {n:"덴드리",cr:"calm",x:"성산 삼달리의 조용한 카페",w:"수·목요일(6·7일)은 쉬는 날",p:"성산 덴드리",tel:"0507-1486-1178"},
+ {n:"서귀피안 베이커리",cr:"calm",x:"섭지코지 근처, 바다가 보이는 3층 빵집 카페. 빵은 아침 8시부터 나와요.",rv:"예약 안 받아요",p:"서귀피안 베이커리"},
+ {n:"프릳츠 제주성산점",cr:"hot",x:"빵과 커피로 이름난 카페. 아침 8시~저녁 7시",p:"프릳츠 제주성산점",tel:"064-782-2045"}],
+southwest:[
+ {n:"원앤온리",cr:"hot",x:"산방산 아래 바닷가 큰 카페. 주차장이 넓어요.",p:"원앤온리 제주",tel:"064-794-0117"},
+ {n:"뷰스트",x:"사계해변 앞, 큰 창으로 바다가 보여요.",p:"사계 뷰스트",tel:"0507-1356-9272"},
+ {n:"커피스케치",x:"산방산과 용머리해안이 보이는 카페",w:"화요일(5일)에 쉴다는 안내도 있어요",p:"산방산 커피스케치"},
+ {n:"위이",cr:"hot",x:"산방산이 보이는 카페 겸 와인바. 안덕 신화역사로, 밤 10시까지 열어요.",w:"수요일(6일)은 쉬는 날",p:"안덕 카페 위이"}],
+seogwipo:[
+ {n:"테라로사 서귀포점",cr:"calm",x:"쇠소깍 근처 큰 커피집",p:"테라로사 서귀포점",tel:"1668-2764"},
+ {n:"서연의집",cr:"calm",x:"위미 바닷가 카페. 2층 테라스가 인기 자리예요.",p:"위미 서연의집"},
+ {n:"카페 담소요",x:"한라산이 보이는 넓은 정원 카페",p:"카페 담소요"}],
+jejusi:[
+ {n:"노을리",cr:"hot",x:"애월 바닷가 큰 카페. 해 질 때(1월 초 5시 40분쯤) 좋아요.",w:"2·3층은 아이가 들어갈 수 없어요",p:"애월 노을리",tel:"0507-1491-5032"},
+ {n:"픽업카페",cr:"hot",x:"명란마요소금빵 빵집. 동문시장 근처, 포장해 가요.",rv:"앱으로 줄서기",p:"제주시 픽업카페"},
+ {n:"제주당",cr:"hot",x:"애월의 큰 빵집 카페. 숙소에서 가까워요. 잔디밭이 넓어요.",p:"제주당 애월"}]
+};
+const E=encodeURIComponent,B=' target="_blank" rel="noopener"';
+const kk=p=>GO+(typeof p=="string"?"k/search?q="+E(p):`k/route?ep=${p[1]},${p[2]}&by=CAR&_n=${E(p[0])}`);
+const nv=p=>GO+(typeof p=="string"?"search?query="+E(p):`route/car?dlat=${p[1]}&dlng=${p[2]}&dname=${E(p[0])}`);
+const row=s=>`<li><b${s.rg?` style="color:var(${s.rg})"`:""}>${s.n}${s.tag?` <span class="rk">· ${s.tag}</span>`:""}</b><p>${s.x}</p>${s.w?`<p class="note">${s.w}</p>`:""}${s.cr||s.rv?`<p class="tg">${s.cr?`<span class="cr ${s.cr}">${s.cr=="hot"?"사람 많아요":"여유 있어요"}</span>`:""}${s.rv?`<span class="rv${s.rv=="예약 가능"?" ok":""}">${s.rv}</span>`:""}</p>`:""}<div class="bt"><a class="nvb" href="${nv(s.p)}"${B}>네이버<br>길찾기</a><a class="go" href="${kk(s.p)}"${B}>카카오<br>길찾기</a>${s.tel?`<a class="tel" href="${GO}tel/${s.tel}"${B}><span>전화<small>${s.tel}</small></span></a>`:""}</div></li>`;
+const ul=a=>`<ul>${a.map(row).join("")}</ul>`;
+const S=[...L,{id:"cafe",c:"--d5",k:"카페"},{id:"rain",c:"--d6",k:"비 올 때"}];
+const RK={};L.forEach(a=>{RK[a.c]=a.k;[...a.see,...a.eat,...CF[a.id]].forEach(s=>s.rg=a.c)});
+const ALL={};[...L.flatMap(a=>[...a.see,...a.eat]),...Object.values(CF).flat()].forEach(s=>ALL[s.n]=s);
+Object.assign(ALL,{
+ "국립제주박물관":{n:"국립제주박물관",x:"제주 옛이야기를 보는 실내 박물관. 무료예요.",p:"국립제주박물관",rg:"--d4"}});
+const A=(n,x)=>{const o=Object.assign({},ALL[n],x?{x}:{});o.tag=RK[o.rg];return o};
+const RAIN=[
+ {id:"east",it:[A("아쿠아플라넷","성산일출봉 바로 옆 큰 실내 수족관"),A("빛의 벙커","실내 그림 전시. 비자림과 성산 사이에 있어요.")]},
+ {id:"southwest",it:[A("오설록 티뮤지엄","실내 찻집과 전시관. 녹차 아이스크림"),A("산방산 탄산온천","실내 온천이라 비가 와도 괜찮아요.")]},
+ {id:"jejusi",it:[A("국립제주박물관")]}];
+const BK=[
+ {n:"성산일출봉",w:"바람이 아주 세거나 비가 오면",alt:[A("아쿠아플라넷","바로 옆 실내 수족관"),A("빛의 벙커"),A("광치기해변","비는 안 오고 바람만 셀 때. 아래에서 일출봉 사진만 찍어요.")]},
+ {n:"비자림",w:"비가 많이 오면",alt:[A("빛의 벙커","실내 그림 전시. 비자림에서 성산 가는 길에 있어요.")]},
+ {n:"카멜리아힐 · 귤 따기",w:"비가 오면 (밖에서 걷는 곳이에요)",alt:[A("오설록 티뮤지엄"),A("산방산 탄산온천","온천을 길게 하고 쉬어요.")]},
+ {n:"송악산 둘레길 · 사계해변",w:"바람이 세거나 비가 오면",alt:[A("산방산 탄산온천"),A("오설록 티뮤지엄")]},
+ {n:"산방산 탄산온천",w:"문을 닫았거나 사람이 너무 많으면",alt:[A("오설록 티뮤지엄")]},
+ {n:"붉은오름자연휴양림",w:"눈이 오거나 길이 얼면",alt:[A("테라로사 서귀포점","쇠소깍 근처 큰 커피집. 산길 대신 바닷가 길로 가요.")]},
+ {n:"이호테우해변",w:"비가 오면",alt:[A("국립제주박물관","제주시 안, 실내 박물관. 무료예요."),A("노을리","바다가 보이는 카페 안에서 쉬어요.")]},
+ {n:"만선식당",w:"5일(화)은 쉬는 날",alt:[A("부두식당 · 대방어 꼭!","같은 모슬포. 대방어횟집, 쉬는 날 없음"),A("항구식당","같은 모슬포. 9명 예약 가능")]},
+ {n:"부두식당",w:"자리가 없거나 문을 닫았으면",alt:[A("항구식당","바로 근처. 제철 방어 회")]},
+ {n:"나목도식당",w:"6일(수)은 쉬는 날",alt:[A("가시식당","바로 근처, 두루치기와 몸국")]},
+ {n:"한라전복 성산본점",w:"수요일은 쉬고, 오후 3시에 닫아요",alt:[A("오조해녀의집","전복죽. 성산일출봉에서 차로 10분")]},
+ {n:"숙성도 노형본관",w:"줄이 너무 길면",alt:[A("늘봄흑돼지","같은 동네. 9명 방 예약 가능")]},
+ {n:"덴드리 (카페)",w:"6·7일은 쉬는 날",alt:[A("서귀피안 베이커리","성산 바닷가 빵집 카페")]},
+ {n:"위이 (카페)",w:"6일(수)은 쉬는 날",alt:[A("뷰스트","사계해변 앞, 바다가 보여요.")]}];
+["--d1","--d1","--d2","--d2","--d2","--d3","--d4","--d2","--d2","--d3","--d1","--d4","--d1","--d2"].forEach((c,i)=>BK[i].c=c);
+const NV=q=>`https://search.naver.com/search.naver?query=${E(q)}`;
+const rainHTML=`<section id="rain" style="--c:var(--d6)"><div class="dh in"><h3>비 오거나 못 갈 때</h3><p>막히면 여기로 가요. 아침에 날씨와 길을 먼저 보세요.</p></div><div class="in"><div class="bt" style="margin-top:18px"><a class="tel" href="${NV("제주 날씨")}"${B}>제주 날씨</a><a class="tel" href="${NV("제주 도로 통제")}"${B}>도로 통제</a><a class="tel" href="${NV("제주공항 결항")}"${B}>비행기 결항</a></div><p class="cap" style="margin-top:8px">눈이 오면 한라산 쪽 산길(1100도로·5·16도로)이 막혀요. 바닷가 길로 돌아가요.</p><div class="lg">${L.map(a=>`<span style="color:var(${a.c})">■ ${a.k}</span>`).join("")}</div><p class="cap">장소 이름 글씨 색이 어느 쪽인지 알려 줘요.</p><h4>비 오면 갈 실내</h4>${RAIN.map(r=>{const a=L.find(x=>x.id==r.id);return`<div style="--c:var(${a.c})"><h4 style="padding-top:10px;font-size:24px">${a.k}</h4>${ul(r.it)}</div>`}).join("")}<h4>못 가게 되면 여기로</h4>${BK.map(b=>`<div class="bk" style="--c:var(${b.c})"><b style="color:var(${b.c})">${b.n} <span class="rk">· ${RK[b.c]}</span></b><p>${b.w}</p>${ul(b.alt)}</div>`).join("")}</div></section>`;
+$("#nav").innerHTML=S.map(a=>`<a id="n-${a.id}" href="#${a.id}" style="--c:var(${a.c})">${a.k}</a>`).join("");
+$("#main").innerHTML=L.map(a=>`<section id="${a.id}" style="--c:var(${a.c})"><div class="dh in"><h3>${a.k}</h3><p>${a.far}</p></div><div class="in"><h4>볼 곳</h4>${ul(a.see)}<h4>먹을 곳</h4>${ul(a.eat)}<h4>카페</h4>${ul(CF[a.id])}<a class="wl" href="https://search.naver.com/search.naver?query=${E(a.q)}"${B}>${a.q} 보기</a></div></section>`).join("")
++`<section id="cafe" style="--c:var(--d5)"><div class="dh in"><h3>카페 모아보기</h3><p>지역별 카페를 한곳에 모았어요. 위 지역 항목에 있는 것과 같아요.</p></div><div class="in">${L.map(a=>`<div style="--c:var(${a.c})"><h4>${a.k} 카페 ${CF[a.id].length}곳</h4><p class="cap">${a.far}</p>${ul(CF[a.id])}</div>`).join("")}</div></section>`+rainHTML;
+
+{const C=[[126.16,33.30],[126.22,33.37],[126.27,33.41],[126.32,33.46],[126.40,33.49],[126.49,33.515],[126.55,33.525],[126.62,33.535],[126.67,33.552],[126.76,33.56],[126.86,33.525],[126.92,33.49],[126.952,33.462],[126.935,33.42],[126.86,33.33],[126.72,33.275],[126.56,33.238],[126.42,33.235],[126.32,33.215],[126.25,33.205],[126.19,33.24]].map(([o,a])=>[(o-126.12)/.87*1000,(33.6-a)/.43*600]);
+const n=C.length,g=i=>C[(i+n)%n];let p=`M${C[0]}`;
+for(let i=0;i<n;i++){const a=g(i-1),b=g(i),c=g(i+1),d=g(i+2);p+=`C${b[0]+(c[0]-a[0])/6},${b[1]+(c[1]-a[1])/6} ${c[0]-(d[0]-b[0])/6},${c[1]-(d[1]-b[1])/6} ${c}`}
+const pill=(x,y,t,c,id)=>`<a class="pl" href="#${id}"><rect x="${x-88}" y="${y-38}" width="176" height="76" rx="14" fill="var(${c})"/><text x="${x}" y="${y+17}" text-anchor="middle" fill="#fff">${t}</text></a>`;
+const dot=(x,y)=>`<circle cx="${x}" cy="${y}" r="13" fill="#fff" stroke="#14212b" stroke-width="8"/>`;
+const tt=(x,y,t,a)=>`<text class="h" x="${x}" y="${y}" text-anchor="${a}">${t}</text>`;
+$("#map").innerHTML=`<path d="${p}Z" transform="translate(0 12)" fill="#7fbfd8"/><path d="${p}Z" fill="#f6edcf"/>
+<path d="M330 395C410 375 440 290 500 285C560 290 590 375 690 400C600 440 420 440 330 395Z" fill="#a9cf94"/><path d="M500 285C560 290 590 375 690 400C640 425 560 432 500 430C520 380 515 330 500 285Z" fill="#8dbb79"/>
+${dot(427,130)}${dot(317,267)}
+${tt(427,92,"공항","middle")}${tt(290,284,"숙소","end")}${tt(505,372,"한라산","middle")}
+${pill(560,180,"제주시","--d4","jejusi")}${pill(850,220,"동쪽","--d1","east")}${pill(215,440,"서남쪽","--d2","southwest")}${pill(540,478,"서귀포","--d3","seogwipo")}<defs><marker id="ar" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.4" markerHeight="3.4" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14212b"/></marker></defs><g id="rg"></g>`}
+
+{const WP={A:[427,130],H:[317,267],E1:[794,153],E2:[935,200],S1:[701,321],S2:[510,488],W1:[195,505],W2:[200,410]};
+const RT={
+R:{o:["A","E1","E2","S1","S2","W1","W2","H"],sum:"첫날 가장 먼 동쪽부터 가요. 이 순서는 가는 날 쉬는 곳이 나목도식당 하나뿐이에요.",d:[
+ {t:"1일째 · 5일(화)",s:"공항 도착 → 동문시장(선물, 시간 되면) → 비자림 → 성산일출봉·광치기해변 → 숙소",n:"동쪽에서 숙소까지 차로 1시간 20분쯤. 비자림은 오후 5시까지 들어가요.",go:["jejusi","east"]},
+ {t:"2일째 · 6일(수)",s:"숙소 → 붉은오름·가시리(가시식당) → 서귀포 시내(저녁 천짓골식당) → 숙소",off:"나목도식당은 이 날 쉬어요. 가시식당으로 가요.",go:["seogwipo"]},
+ {t:"3일째 · 7일(목)",s:"숙소 → 산방산 온천·카멜리아힐 → 송악산·모슬포(부두식당 대방어) → 오설록 → 공항",go:["southwest"]}]},
+L:{o:["A","H","W2","W1","S2","S1","E2","E1"],sum:"첫날 가까운 서쪽부터 가요. 대신 가는 날 쉬는 곳이 더 많고(만선식당·나목도식당·덴드리), 마지막 날 가장 먼 동쪽에서 공항으로 가요.",d:[
+ {t:"1일째 · 5일(화)",s:"공항 도착 → 숙소에 짐 두기 → 오설록 → 송악산·모슬포(부두식당 대방어) → 산방산 온천·카멜리아힐 → 숙소",off:"만선식당이 이 날 쉬어요. 대방어는 부두식당이나 항구식당에서 먹어요. 커피스케치도 쉴 수 있어요.",go:["southwest"]},
+ {t:"2일째 · 6일(수)",s:"숙소 → 붉은오름·가시리(가시식당) → 위미 바닷가 카페 → 숙소",off:"나목도식당은 이 날 쉬어요. 가시식당으로 가요.",go:["seogwipo"]},
+ {t:"3일째 · 7일(목)",s:"숙소 → 성산일출봉·광치기해변 → 비자림 → 동문시장(선물, 시간 되면) → 공항",n:"숙소에서 동쪽까지 차로 1시간 20분쯤. 비행기 시간을 넉넉히 잡아요.",off:"덴드리는 이 날 쉬어요.",go:["east","jejusi"]}]}};
+const m=$("#map"),rg=$("#rg"),out=$("#rout"),bs=document.querySelectorAll("#rbox button");
+const draw=k=>{m.classList.toggle("rt",!!k);if(!k){rg.innerHTML=out.innerHTML="";return}
+const R=RT[k],P=R.o.map(i=>WP[i]),n=P.length;let cs="",ln="",bd="";
+P.forEach((p,i)=>{const q=P[(i+1)%n],dx=q[0]-p[0],dy=q[1]-p[1],d=Math.hypot(dx,dy),s=30/d,e=38/d,c=`${p[0]+dx*s},${p[1]+dy*s} ${q[0]-dx*e},${q[1]-dy*e}`;cs+=`<polyline points="${c}" fill="none" stroke="#fff" stroke-width="15" stroke-linecap="round"/>`;ln+=`<polyline points="${c}" fill="none" stroke="#14212b" stroke-width="7" stroke-linecap="round" marker-end="url(#ar)"/>`;bd+=`<circle cx="${p[0]}" cy="${p[1]}" r="25" fill="#14212b" stroke="#fff" stroke-width="5"/><text class="rn" x="${p[0]}" y="${p[1]+11}" text-anchor="middle" fill="#fff">${i+1}</text>`});
+rg.innerHTML=cs+ln+bd;
+out.innerHTML=`<p class="rsum">${R.sum}</p>`+R.d.map(d=>`<div class="day"><h5>${d.t}</h5><p>${d.s}</p>${d.n?`<p class="cap">${d.n}</p>`:""}${d.off?`<p class="off">${d.off}</p>`:""}<div class="chips">${d.go.map(id=>{const a=L.find(x=>x.id==id);return`<a href="#${id}" style="--c:var(${a.c})">${a.k} 보기</a>`}).join("")}</div></div>`).join("")+`<p class="cap" style="margin-top:10px">지도의 번호가 도는 순서예요. 하루가 끝나면 숙소로 돌아와요. 도착·출발 비행기 시간에 맞춰 빼고 넣어요.</p>`};
+bs.forEach(b=>b.addEventListener("click",()=>{const on=b.getAttribute("aria-pressed")!="true";bs.forEach(x=>x.setAttribute("aria-pressed",String(on&&x==b)));draw(on&&b.dataset.r)}));}
+
+{const t=$("#top"),secs=S.map(a=>[a.id,$("#"+a.id),$("#n-"+a.id)]);let busy=false,cur;
+const f=()=>{busy=false;t.classList.toggle("on",scrollY>600);let k="";for(const[id,el]of secs)if(el.getBoundingClientRect().top<140)k=id;if(k!==cur){cur=k;for(const[id,,nb]of secs)nb.setAttribute("aria-current",id==k)}};
+addEventListener("scroll",()=>{if(!busy){busy=true;requestAnimationFrame(f)}},{passive:true});f();
+t.addEventListener("click",e=>{e.preventDefault();scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});history.replaceState(null,"",location.pathname+location.search)});
+const h=S.find(a=>"#"+a.id==location.hash);if(h)$("#"+h.id).scrollIntoView()}
+
+$("#more").innerHTML=[["check","준비물"],["cost","비용"],["y20","20대만 따로 갈 곳"]].map(([k,n])=>`<a class="r" href="./#${k}"${B}>${n}</a>`).join("");
+}
+</script>
+</body>
+</html>
